@@ -44,4 +44,8 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rubocop', '~> 1.74'
   spec.add_development_dependency 'simplecov', '~> 0.22.0'
   spec.add_development_dependency 'webmock', '~> 3.18'
+  spec.add_development_dependency 'bundler-audit', '~> 0.9'
+  spec.add_development_dependency 'reek', '~> 6.5'
+  spec.add_development_dependency 'rubycritic', '~> 4.9'
+  spec.add_development_dependency 'fasterer', '~> 0.11'
 end

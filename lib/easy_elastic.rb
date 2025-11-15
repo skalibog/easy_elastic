@@ -4,6 +4,9 @@ require 'easy_elastic/index'
 require 'easy_elastic/query_builder'
 require 'easy_elastic/response'
 require 'easy_elastic/errors'
+require 'easy_elastic/search/query_dsl'
+require 'easy_elastic/search'
+require 'easy_elastic/search_builder'
 
 module EasyElastic
   class << self

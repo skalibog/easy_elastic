@@ -1,0 +1,8 @@
+paths:
+  - lib
+  - examples
+minimum_score: 80
+exclude_paths:
+  - spec
+  - coverage
+  - tmp

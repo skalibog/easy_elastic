@@ -1,0 +1,9 @@
+paths:
+  - lib
+  - examples
+exclude_paths:
+  - spec
+  - coverage
+  - tmp
+  - examples/advanced_search.rb
+  - examples/usage.rb
